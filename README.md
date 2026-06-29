@@ -1,9 +1,13 @@
 # Grape Server
 
-- Rails API project powered by Grape, PostgreSQL, JWT, Jbuilder and Pagy
+- Rails API project powered by Grape, PostgreSQL, JWT, Jbuilder and Pagy,缓存（Solid Cache）,队列（Solid Queue）,Action Cable,Active Storage,测试框架
 - 直接从路由和参数声明产出 OpenAPI 文档,代码就是文档,不用单独去写API文档
-- 得益于grape项目结构的一致性,本项目增加了单表 CRUD 代码生成器(Rails 项目本身就有很多脚手架,但很多时候我们并不清晰知道api的参数,所以使用了grape,具体参见README.md 单表 CRUD 代码生成器)
-- Grape 的价值在于2012年起就把"声明式 API + 自动文档"做得很完善，是这个范式的优秀实践之一
+- 得益于grape项目结构的一致性,本项目增加了 **单表 CRUD 代码生成器** (Rails 项目本身就有很多脚手架,但很多时候我们并不清晰知道api的参数,所以使用了grape,具体参见README.md  **单表 CRUD 代码生成器**)
+- Grape 的价值在于2012年起就把"声明式 API + 自动文档"做得很完善，是这个范式的优秀实践之一,并且代码和Rails 一样很简短,从下图就可见一斑.
+
+<img width="2848" height="1932" alt="图片" src="https://github.com/user-attachments/assets/63bc14c9-962f-408b-9851-cae830986d76" />
+<img width="1521" height="1022" alt="图片" src="https://github.com/user-attachments/assets/5d0b793d-7aa7-438a-8611-3a013c0396e7" />
+
 
 ## Stack
 
@@ -22,7 +26,7 @@
 ### Rails 提供的底座
 
 - **Active Record**：宇宙第一的 ORM，迁移、关联、枚举、回调、校验开箱即用，单表/多表 CRUD 几乎零样板。
-- **生态完备**：缓存（Solid Cache）、队列（Solid Queue,rails 8已经可以不用sidekiq和redis）、Action Cable、Active Storage、测试框架、安全审计（brakeman/bundler-audit）一应俱全，无需拼装第三方。
+- **生态完备**：缓存（Solid Cache）、队列（Solid Queue）、Action Cable、Active Storage、测试框架、安全审计（brakeman/bundler-audit）一应俱全，无需拼装第三方。
 - **约定胜配置**：目录结构、自动加载、环境分离、数据库管理、资产编译都有标准答案，团队上手成本极低。
 - **性能与稳定性**：Puma 多线程、Bootsnap 加速启动、Thruster 静态加速，生产可用。
 - **长期维护**：Rails 8 持续演进，社区庞大，重大安全补丁及时。
