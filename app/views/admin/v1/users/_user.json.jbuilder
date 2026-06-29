@@ -1,0 +1,9 @@
+json.id admin_user.id
+json.username admin_user.username
+json.email admin_user.email
+json.role admin_user.role
+json.status admin_user.status
+json.last_sign_in_at admin_user.last_sign_in_at
+json.discarded_at admin_user.discarded_at
+json.created_at admin_user.created_at
+json.updated_at admin_user.updated_at
