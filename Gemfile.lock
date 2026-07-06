@@ -144,7 +144,7 @@ GEM
       zeitwerk (>= 2.6)
     grape-swagger (2.1.4)
       grape (>= 1.7, < 4.0)
-    grape-swagger-rails (1.0.3)
+    grape-swagger-rails (1.0.4)
       haml-rails (>= 2.0, < 4.0)
       ostruct (>= 0.6, < 1.0)
       railties (>= 7.2.2.2, < 8.2)
@@ -477,7 +477,7 @@ CHECKSUMS
   globalid (1.4.0) sha256=037f12fbf1d9d7a014d501c2d5c77356fd4ddd96d7a7991d6700bba96706f427
   grape (3.3.1) sha256=e723e52576e4394c1c9fbf7af59d4fd1b048311eaf824a2a525d838398f244bf
   grape-swagger (2.1.4) sha256=3279351bebafbca24e0331b9f7c6dbfefb262042a1f3d224ed41cf2be4aee35b
-  grape-swagger-rails (1.0.3) sha256=d038f63f510750494a1838c00036d250544bab8ea66f0662dd18d78122d67547
+  grape-swagger-rails (1.0.4) sha256=1752d99849c81a55e4cd592be9489282a1b775edf4c59328a990fb85a421de06
   haml (7.2.0) sha256=87fd2b71f7feab1724337b090a7d767f5ab2d42f08c974f3ead673f18cfcd55a
   haml-rails (3.0.0) sha256=091fe496a85ca521d9cac87fb50f1ecf77a57974a99aa7e267130add81a5585f
   i18n (1.15.2) sha256=00f9eb62412fe593b2a65a97daa75300d37abb8f7202ec748e94b6d46a9dd1b5
